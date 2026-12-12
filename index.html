@@ -1,11 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>KagazKin | Make room for your thoughts</title>
+
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <script
+      src="https://kit.fontawesome.com/d7e76cad7f.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- ========== Start header Section ========== -->
+    <header class="header">
+      <!-- logo -->
+      <a href="#home" class="logo">
+        <img src="./images/favicon.png" alt="KagazKin logo" />
+        <div class="logo-text">
+          <h2>KAGAZKIN</h2>
+          <span>Make room for your thoughts.</span>
+        </div>
+      </a>
+
+      <!-- navigation -->
+      <nav class="navbar" id="navbar">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#products">Collection</a></li>
+          <li><a href="#pricing">Bundles</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- header actions -->
+      <div class="header-actions">
+        <!-- Cart -->
+        <a href="#products" class="cart" aria-label="Shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count">0</span>
+        </a>
+
+        <!-- Theme Toggle -->
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to dark theme"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <!-- Hamburger -->
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navbar"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+    <!-- ========== End header Section ========== -->
+  </body>
 </html>
