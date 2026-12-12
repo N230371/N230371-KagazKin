@@ -49,3 +49,24 @@ themeToggle.addEventListener("click", () => {
 });
 
 //* header ended
+
+//* hero section greeting
+const greeting = document.querySelector(".hero-greeting")
+
+function updateGreeting() {
+    const currentHour = new Date().getHours()
+
+    let message;
+
+    if (currentHour < 12) {
+        message="Good Morning! Begin with a fresh page."
+    } else if (currentHour < 17) {
+        message="Good Afternoon! Make time your thoughts."
+    } else {
+        message="Good evening! Unwind with your thoughts."
+    }
+
+    greeting.innerText=message
+}
+
+updateGreeting();
