@@ -6,9 +6,11 @@ const navbar = document.getElementById("navbar");
 menuToggle.addEventListener("click", () => {
   const isOpen = navbar.classList.toggle("active");
 
-  console.log("Menu state:", isOpen);
+  updateMenuButton(isOpen);
+});
 
-  // Update accessibility attributes
+// update hamburger icon
+function updateMenuButton(isOpen) {
   menuToggle.setAttribute("aria-expanded", isOpen);
 
   menuToggle.setAttribute(
@@ -16,20 +18,32 @@ menuToggle.addEventListener("click", () => {
     isOpen ? "Close navigation menu" : "Open navigation menu",
   );
 
-  // Change hamburger to cross and vice versa
   menuToggle.innerHTML = isOpen
     ? '<i class="fa-solid fa-xmark"></i>'
     : '<i class="fa-solid fa-bars"></i>';
-});
+}
 
+// close menu
 function closeMenu() {
   navbar.classList.remove("active");
 
-  menuToggle.setAttribute("aria-expanded", "false");
-  menuToggle.setAttribute("aria-label", "Open navigation menu");
-
-  menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  updateMenuButton(false);
 }
+
+// close menu when a navigation link is clicked
+const navLinks = navbar.querySelectorAll("a");
+
+navLinks.forEach((link) => {
+  link.addEventListener("click", closeMenu);
+});
+
+// close menu when escape key is pressed
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeMenu();
+  }
+});
+
 // theme toggle
 const themeToggle = document.getElementById("themeToggle");
 
@@ -51,22 +65,22 @@ themeToggle.addEventListener("click", () => {
 //* header ended
 
 //* hero section greeting
-const greeting = document.querySelector(".hero-greeting")
+const greeting = document.querySelector(".hero-greeting");
 
 function updateGreeting() {
-    const currentHour = new Date().getHours()
+  const currentHour = new Date().getHours();
 
-    let message;
+  let message;
 
-    if (currentHour < 12) {
-        message="Good Morning! Begin with a fresh page."
-    } else if (currentHour < 17) {
-        message="Good Afternoon! Make time your thoughts."
-    } else {
-        message="Good evening! Unwind with your thoughts."
-    }
+  if (currentHour < 12) {
+    message = "Good Morning! Begin with a fresh page.";
+  } else if (currentHour < 17) {
+    message = "Good Afternoon! Make time your thoughts.";
+  } else {
+    message = "Good evening! Unwind with your thoughts.";
+  }
 
-    greeting.innerText=message
+  greeting.innerText = message;
 }
 
 updateGreeting();

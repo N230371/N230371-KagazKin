@@ -537,3 +537,148 @@ body.dark .image-label {
 }
 
 /***** End hero section Section *****/
+
+/***** about Section *****/
+.about {
+  background: var(--color3);
+  padding: 7rem 8% 3rem;
+  overflow: hidden;
+}
+/* about main */
+.about-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5rem;
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+/* about image */
+.about-image {
+  position: relative;
+  width: 100%;
+  max-width: 53rem;
+  justify-self: end;
+}
+.about-image img {
+  display: block;
+  width: 100%;
+  height: 48rem;
+  object-fit: cover;
+  border-radius: 0.8rem;
+  border: 6px solid snow;
+  box-shadow: var(--box-shadow);
+}
+
+.about-img-label {
+  position: absolute;
+  top: 2rem;
+  right: -2rem;
+  background: var(--color3);
+  color: var(--color1);
+  padding: 1.2rem 1.8rem;
+  font-size: 1.2rem;
+  letter-spacing: 0.15rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-content {
+  max-width: 58rem;
+}
+.about-tag {
+  display: inline;
+  font-size: 1.5rem;
+  color: var(--color5);
+  letter-spacing: 0.1rem;
+  margin-bottom: 2.5rem;
+  font-weight: 500;
+}
+.about-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(3rem, 4.5vw, 6rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color1);
+  margin-bottom: 2.5rem;
+}
+
+.about-content p {
+  font-size: 1.8rem;
+  line-height: 1.4;
+}
+
+.about-content h2 span {
+  color: var(--color2);
+  font-style: italic;
+}
+.about-description {
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-around;
+  text-align: left;
+  gap: 2rem;
+  flex-wrap: wrap;
+  max-width: 48rem;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: var(--color4);
+  margin: 3rem auto;
+}
+
+.about-why h3,
+.about-how h3 {
+  color: var(--color2);
+}
+
+@media (max-width: 990px) {
+  .about {
+    padding: 5rem 6% 3rem;
+  }
+
+  .about-main {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .about-content {
+    /* text-align: center; */
+    margin: 0 auto;
+  }
+
+  .about-content h2 {
+    font-size: clamp(2.6rem, 10vw, 4.5rem);
+  }
+
+  .about-description {
+    margin-left: 2.6rem;
+    margin-right: auto;
+    justify-content: flex-start;
+    /* align-items: flex-start; */
+
+    font-size: 1.7rem;
+  }
+
+  .about-image {
+    max-width: 43rem;
+    justify-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-image img {
+    height: 30rem;
+  }
+}
+
+/* dark theme */
+body.dark .about-content h2,
+body.dark .about-description {
+  color: var(--color1);
+}
+
+body.dark .about-img-label {
+  background: #383027;
+  color: var(--color1);
+}
+/***** End about Section *****/
