@@ -84,3 +84,98 @@ function updateGreeting() {
 }
 
 updateGreeting();
+
+
+//* our collection(products)
+
+const productContainer = document.getElementById("productContainer");
+
+let products = [];
+
+// Get products from JSON file
+async function loadProducts() {
+  try {
+    const response = await fetch("../data/products.json");
+
+    products = await response.json();
+
+    displayProducts(products);
+  } catch (error) {
+    console.error("Unable to load products:", error);
+    productContainer.textContent = "Products could not be loaded.";
+  }
+}
+
+// Display product cards
+function displayProducts(productList) {
+  productContainer.innerHTML = "";
+
+  productList.forEach((product) => {
+    const productCard = document.createElement("div");
+
+    productCard.classList.add("product-card");
+
+    productCard.innerHTML = `
+      <div class="product-image">
+        <img src="${product.image}" alt="${product.alt}">
+      </div>
+
+      <div class="product-info">
+        <p class="product-category">
+          ${product.category}
+        </p>
+
+        <h3>${product.name}</h3>
+
+        <p class="product-description">
+          ${product.description}
+        </p>
+
+        <div class="product-bottom">
+          <span class="product-price">
+            ₹${product.price}
+          </span>
+
+          <button class="add-cart-btn">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    `;
+
+    productContainer.appendChild(productCard);
+  });
+}
+
+// Load products when page loads
+loadProducts();
+
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+
+// Add click event to every filter button
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    // Get selected category
+    const selectedCategory = button.dataset.category;
+
+    // Remove active class from all buttons
+    filterButtons.forEach((btn) => {
+      btn.classList.remove("active");
+    });
+
+    // Add active class to clicked button
+    button.classList.add("active");
+
+    // Filter products
+    if (selectedCategory === "all") {
+      displayProducts(products);
+    } else {
+      const filteredProducts = products.filter((product) => {
+        return product.category === selectedCategory;
+      });
+
+      displayProducts(filteredProducts);
+    }
+  });
+});
