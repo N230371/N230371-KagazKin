@@ -1,49 +1,38 @@
 [
-    {
-        "id":1,
-        "name":"Little Start",
-        "tagline":"A lovely beginning",
-        "description":"Everything you need ot add a little creativity to your everyday notes.",
-        "price":249,
-        "originalPrice":298,
-        "label":"Perfect for Beginners",
-    "items":[
-        "Little Notes Notebook",
-        "Memory Sticker Pack"
-    ],
-    "image":"../images/bundles/little-start.png",
-    "alt":"Notebook and decorative stickers stationery bundle"
-    },
-    {
-        "id":2,
-        "name":"Journal Lover",
-        "tagline":"For the thoughtful souls",
-        "description":"A beautiful collection for capturing memories, ideas and little moments.",
-        "price":499,
-        "originalPrice":547,
-         "label": "Most Loved",
-    "items": [
-      "The Everyday Journal",
-      "Memory Sticker Pack",
-      "Bookmark"
-    ],
-    "image": "../images/bundles/journal-lover.png",
+  {
+    "id": 1,
+    "name": "Little Start",
+    "tagline": "A lovely beginning",
+    "description": "Everything you need ot add a little creativity to your everyday notes.",
+    "price": 249,
+    "originalPrice": 298,
+    "label": "Perfect for Beginners",
+    "items": ["Little Notes Notebook", "Memory Sticker Pack"],
+    "image": "/N230371-KagazKin/images/bundles/little-start.png",
+    "alt": "Notebook and decorative stickers stationery bundle"
+  },
+  {
+    "id": 2,
+    "name": "Journal Lover",
+    "tagline": "For the thoughtful souls",
+    "description": "A beautiful collection for capturing memories, ideas and little moments.",
+    "price": 499,
+    "originalPrice": 547,
+    "label": "Most Loved",
+    "items": ["The Everyday Journal", "Memory Sticker Pack", "Bookmark"],
+    "image": "/N230371-KagazKin/images/bundles/journal-lover.png",
     "alt": "Journal stationery gift bundle with stickers and bookmark"
   },
   {
-    "id":3,
-    "name":"Creative Desk",
-    "tagline":"Make every day productive",
-    "description":"Your complete desk companion to plan, organise and create every day.",
-    "price":899,
-    "originalPrice":927,
-    "label":"Complete Collection",
-    "items":[
-        "The Everyday Journal",
-        "Daily Focus Planer",
-        "Weekly Desk Pad"
-    ],
-    "image":"../images/bundles/creative-desk.png",
-    "alt":"Complete stationery desk bundle with journal and planners."
+    "id": 3,
+    "name": "Creative Desk",
+    "tagline": "Make every day productive",
+    "description": "Your complete desk companion to plan, organise and create every day.",
+    "price": 899,
+    "originalPrice": 927,
+    "label": "Complete Collection",
+    "items": ["The Everyday Journal", "Daily Focus Planer", "Weekly Desk Pad"],
+    "image": "/N230371-KagazKin/images/bundles/creative-desk.png",
+    "alt": "Complete stationery desk bundle with journal and planners."
   }
 ]

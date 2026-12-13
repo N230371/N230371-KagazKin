@@ -5,7 +5,7 @@
         "category":"journels",
         "description":"A beautiful space for your everyday thoughts and ideas.",
         "price":349,
-        "image":"../images/products/everyday-journal.png",
+        "image":"/N230371-KagazKin/images/products/everyday-journal.png",
         "alt":"Cream color everyday jounrnal on wooden desk."
     },
     {
@@ -14,7 +14,7 @@
         "category":"journels",
         "description":"A little notebook for all your little thoughts.",
         "price":199,
-        "image":"../images/products/little-notes.png",
+        "image":"/N230371-KagazKin/images/products/little-notes.png",
         "alt":"Minimal poket-sized notes notebook"
     },
     {
@@ -23,7 +23,7 @@
         "category":"planning",
         "description":"Plan your day, organize your tasks and stay focused.",
         "price":299,
-        "image":"../images/products/daily-planner.png"
+        "image":"/N230371-KagazKin/images/products/daily-planner.png"
     },
     {
         "id":4,
@@ -31,7 +31,7 @@
         "category":"planning",
         "description":"Keep your week organised, one page at a time.",
         "price":179,
-        "image":"../images/products/weekly-desk-pad.png",
+        "image":"/N230371-KagazKin/images/products/weekly-desk-pad.png",
         "alt":"Weekly desk planning pad"
     },
     {
@@ -40,7 +40,7 @@
         "category":"accessories",
         "description":"Add a little color and personality to every page.",
         "price":99,
-        "image":"../images/products/sticker-pack.png",
+        "image":"/N230371-KagazKin/images/products/sticker-pack.png",
         "alt":"Decorative stationery sticker collection."
     },
     {
@@ -49,7 +49,7 @@
         "category":"gifts",
         "description":"A thoughtful stationery gift for someone special.",
         "price":699,
-        "image":"../images/products/creative-gift-box.png",
+        "image":"/N230371-KagazKin/images/products/creative-gift-box.png",
         "alt":"Curated stationery gift box"
     }
 ]
