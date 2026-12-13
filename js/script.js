@@ -85,7 +85,6 @@ function updateGreeting() {
 
 updateGreeting();
 
-
 //* our collection(products)
 
 const productContainer = document.getElementById("productContainer");
@@ -95,7 +94,7 @@ let products = [];
 // Get products from JSON file
 async function loadProducts() {
   try {
-    const response = await fetch("../data/products.json");
+    const response = await fetch("./data/products.json");
 
     products = await response.json();
 
@@ -150,7 +149,6 @@ function displayProducts(productList) {
 // Load products when page loads
 loadProducts();
 
-
 const filterButtons = document.querySelectorAll(".filter-btn");
 
 // Add click event to every filter button
@@ -181,32 +179,28 @@ filterButtons.forEach((button) => {
 });
 
 // bundles
-const bundleContainer= document.getElementById("bundleContainer")
+const bundleContainer = document.getElementById("bundleContainer");
 
 async function loadBundles() {
-  try { 
-    const response = await fetch(
-      
-      "../data/bundles.json"
-    )
+  try {
+    const response = await fetch("./data/bundles.json");
 
     const bundles = await response.json();
 
-    displayBundles(bundles)
+    displayBundles(bundles);
   } catch (err) {
-    console.log("Unable to load due to ", err)
-    bundleContainer.textContent="Bundles could not be loaded."
+    console.log("Unable to load due to ", err);
+    bundleContainer.textContent = "Bundles could not be loaded.";
   }
 }
 
-function displayBundles(bundleList)
-{
-  bundleContainer.innerHTML=""
+function displayBundles(bundleList) {
+  bundleContainer.innerHTML = "";
 
   bundleList.forEach((bundle) => {
     const bundleCard = document.createElement("div");
 
-    bundleCard.classList.add("bundle-card")
+    bundleCard.classList.add("bundle-card");
 
     bundleCard.innerHTML = `
     <div class="bundle-image">
@@ -236,8 +230,8 @@ function displayBundles(bundleList)
     </div>
     `;
 
-    bundleContainer.appendChild(bundleCard)
-  })
+    bundleContainer.appendChild(bundleCard);
+  });
 }
 
-loadBundles()
+loadBundles();
