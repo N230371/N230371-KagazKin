@@ -179,3 +179,65 @@ filterButtons.forEach((button) => {
     }
   });
 });
+
+// bundles
+const bundleContainer= document.getElementById("bundleContainer")
+
+async function loadBundles() {
+  try { 
+    const response = await fetch(
+      
+      "../data/bundles.json"
+    )
+
+    const bundles = await response.json();
+
+    displayBundles(bundles)
+  } catch (err) {
+    console.log("Unable to load due to ", err)
+    bundleContainer.textContent="Bundles could not be loaded."
+  }
+}
+
+function displayBundles(bundleList)
+{
+  bundleContainer.innerHTML=""
+
+  bundleList.forEach((bundle) => {
+    const bundleCard = document.createElement("div");
+
+    bundleCard.classList.add("bundle-card")
+
+    bundleCard.innerHTML = `
+    <div class="bundle-image">
+    <img src="${bundle.image}" alt="${bundle.alt}"/>
+    <span class="bundle-label">${bundle.label}</span>
+    </div>
+
+    <div class="bundle-info">
+    <p class="bundle-tagline">${bundle.tagline}</p>
+    <h3>${bundle.name}</h3>
+    <p class="bundle-description">
+    ${bundle.description}
+    </p>
+
+    <ul>
+    ${bundle.items.map((item) => `<li>${item}</li>`).join("")}
+    </ul>
+
+    <div class="bundle-price">
+    <del>₹${bundle.originalPrice}</del>
+    <span>₹${bundle.price}</span>
+    </div>
+
+     <button class="bundle-btn">
+          Explore Bundle
+        </button>
+    </div>
+    `;
+
+    bundleContainer.appendChild(bundleCard)
+  })
+}
+
+loadBundles()
