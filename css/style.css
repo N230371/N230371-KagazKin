@@ -1254,3 +1254,24 @@ footer {
   text-align: center;
 }
 /***** End footer Section *****/
+
+/***** animation Section *****/
+.fadeUp {
+  animation: fadeUp 1.5s ease 0s 1 both;
+  -webkit-animation: fadeUp 1.5s ease 0s 1 both;
+  animation-timeline: view();
+   /* animation-range: entry 0% cover 30%; */
+  animation-range-end: 50%;
+
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.5);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
