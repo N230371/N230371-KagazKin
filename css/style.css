@@ -1048,12 +1048,10 @@ body.dark .about-img-label {
   & h2 {
     font-size: 3rem;
     font-family: "Playfair display", serif;
-    /* font-weight: 500; */
-    /* letter-spacing: 0.2rem; */
   }
   & h3 {
     font-weight: 400;
-    /* letter-spacing: 0.2rem; */
+
     font-size: 1.5rem;
   }
 }
@@ -1078,12 +1076,11 @@ body.dark .about-img-label {
     padding: 2rem;
     font-size: 1.8rem;
   }
-}
-.contact-image img {
-  /* border: 10px solid var(--color3); */
-  border-radius: 1.6rem;
-  width: 48rem;
-  object-fit: cover;
+
+  & img {
+    object-fit: contain;
+    width: 100%;
+  }
 }
 
 .contact-form {
@@ -1104,7 +1101,7 @@ body.dark .about-img-label {
 
     & .form-input {
       display: flex;
-      /* align-items: center; */
+
       justify-content: center;
       width: 100%;
       flex-direction: column;
@@ -1181,3 +1178,79 @@ body.dark .contact-form .contact-form-main input,
   }
 }
 /***** End contact Section *****/
+
+/***** scrollbar Section *****/
+/* scrollbar width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+/* scrollbar background */
+::-webkit-scrollbar-track {
+  background: var(--color3);
+}
+/* moving scrollbar handle */
+::-webkit-scrollbar-thumb {
+  background: var(--color2);
+  border-radius: 10px;
+  border: 2px solid var(--color3);
+}
+/* hover effect */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color1);
+}
+/***** End scrollbar Section *****/
+
+/***** footer Section *****/
+
+footer {
+  margin-top: 4rem;
+  border-top: 0.5px solid var(--border-color);
+  display: flex;
+  padding: 3rem 7rem;
+  flex-direction: column;
+  /* align-items: center;
+  justify-content: center; */
+}
+
+.footer-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  line-height: 1.8;
+  width: 100%;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  /* border: 2px solid yellow; */
+
+  & div h2 {
+    width: 100%;
+    font-size: 2.5rem;
+    font-family: "Playfair display", serif;
+    justify-self: flex-start;
+  }
+
+  & div p {
+    font-size: 1.5rem;
+    width: 45rem;
+  }
+
+  & div ul {
+    line-height: 1.8;
+    list-style: none;
+    & li {
+      font-size: 1.5rem;
+
+      &:hover {
+        color: var(--color2);
+      }
+    }
+  }
+}
+
+.footer .copy {
+  font-size: 1.1rem;
+  padding: 1.2rem;
+  text-align: center;
+}
+/***** End footer Section *****/
