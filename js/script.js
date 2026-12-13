@@ -94,7 +94,7 @@ let products = [];
 // Get products from JSON file
 async function loadProducts() {
   try {
-    const response = await fetch("./data/products.json");
+    const response = await fetch("/N230371-KagazKin/data/products.json");
 
     products = await response.json();
 
@@ -183,7 +183,7 @@ const bundleContainer = document.getElementById("bundleContainer");
 
 async function loadBundles() {
   try {
-    const response = await fetch("./data/bundles.json");
+    const response = await fetch("/N230371-KagazKin/data/bundles.json");
 
     const bundles = await response.json();
 
