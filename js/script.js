@@ -258,3 +258,16 @@ contactForm.addEventListener("submit", (event) => {
 
 // footer
 document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+//  add to cart
+const cartCountEl = document.getElementById("cart-count");
+let count = parseInt(cartCountEl.textContent) || 0;
+
+productContainer.addEventListener("click", (event) => {
+  const button = event.target.closest(".add-cart-btn");
+
+  if (button) {
+    count++;
+    cartCountEl.textContent = count;
+  }
+});
