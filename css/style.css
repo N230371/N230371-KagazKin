@@ -1506,7 +1506,7 @@ body.dark .contact-form .contact-form-main input,
   font-size: 1.4rem;
 }
 
-#welcomeFrom input:focus {
+#welcomeForm input:focus {
   border: 1px solid var(--color2);
 }
 
