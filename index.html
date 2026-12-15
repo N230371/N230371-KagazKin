@@ -8,25 +8,24 @@
 
     <link rel="icon" type="image/png" href="./images/favicon.png" />
     <link rel="stylesheet" href="./css/style.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
 
     <script
       src="https://kit.fontawesome.com/d7e76cad7f.js"
       crossorigin="anonymous"
     ></script>
     <script
-  src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.4/dist/dotlottie-wc.js"
-  type="module">
-</script>
+      src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.4/dist/dotlottie-wc.js"
+      type="module"
+    ></script>
 
     <script src="./js/script.js" defer></script>
   </head>
   <body>
     <!-- ========== Start header Section ========== -->
-    <header class="header" >
+    <header class="header">
       <!-- logo -->
-      <a href="#home" class="logo" data-aos="zoom-in" data-aos-duration="1000">
+      <a href="#home" class="logo">
         <img src="./images/favicon.png" alt="KagazKin logo" />
         <div class="logo-text">
           <h2>KAGAZKIN</h2>
@@ -36,7 +35,7 @@
 
       <!-- navigation -->
       <nav class="navbar" id="navbar">
-        <ul data-aos="zoom-in" data-aos-duration="1000">
+        <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#about">Our Story</a></li>
           <li><a href="#products">Collection</a></li>
@@ -46,7 +45,7 @@
       </nav>
 
       <!-- header actions -->
-      <div class="header-actions" data-aos="zoom-in" data-aos-duration="1000">
+      <div class="header-actions">
         <!-- Cart -->
         <a href="#products" class="cart" aria-label="Shopping cart">
           <i class="fa-solid fa-bag-shopping"></i>
@@ -69,7 +68,6 @@
           aria-label="Open navigation menu"
           aria-expanded="false"
           aria-controls="navbar"
-          data-aos="fade-up"
         >
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -78,16 +76,27 @@
     <!-- ========== End header Section ========== -->
 
     <!-- video -->
-      <video class="hero-video" autoplay muted loop playsinline poster="./images/heroImg.png">
-      <source src="./video/Hand_opening_journal_on_desk_ab2b2926.mp4" type="video/mp4"/>
+    <video
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="./images/heroImg.png"
+    >
+      <source
+        src="./video/Hand_opening_journal_on_desk_ab2b2926.mp4"
+        type="video/mp4"
+      />
     </video>
 
     <!-- ========== Start hero Section ========== -->
     <section class="hero" id="home" data-aos="fade-up">
       <div class="hero-main">
-        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500"
-     >
-          <p class="hero-greeting" data-aos="fade-up">Good Morning! Begin with a fresh Page.</p>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+          <p class="hero-greeting" data-aos="fade-up">
+            Good Morning! Begin with a fresh Page.
+          </p>
 
           <h1 data-aos="fade-up">
             Your thoughts<br />
@@ -106,15 +115,16 @@
           </div>
         </div>
 
-        <div class="hero-image" data-aos="fade-up"
-     data-aos-duration="1000">
+        <div class="hero-image" data-aos="fade-up" data-aos-duration="1000">
           <img
             src="./images/HeroImg2.png"
             alt="Beautiful KagazKin stationery arranged on a desk"
             fetchpriority="high"
             decoding="async"
           />
-          <span class="image-label" data-aos="zoom-in">A LITTLE SPACE FOR YOURSELF</span>
+          <span class="image-label" data-aos="zoom-in"
+            >A LITTLE SPACE FOR YOURSELF</span
+          >
         </div>
       </div>
 
@@ -133,7 +143,12 @@
     <!-- ========== End hero Section ========== -->
 
     <!-- ========== Start Our Story Section ========== -->
-    <section class="about" id="about" data-aos="fade-up" data-aos-duration="1000">
+    <section
+      class="about"
+      id="about"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+    >
       <div class="about-main">
         <div class="about-image">
           <img
@@ -141,7 +156,8 @@
             alt="KagazKin stationery on a desk."
             loading="lazy"
             decoding="async"
-            data-aos="zoom-in" data-aos-duration="1000"
+            data-aos="zoom-in"
+            data-aos-duration="1000"
           />
 
           <span class="about-img-label">
@@ -185,7 +201,12 @@
     <!-- ========== End Our Story Section ========== -->
 
     <!-- ========== Start OUt collection Section ========== -->
-    <section class="products" id="products" data-aos="fade-up" data-aos-duration="1000">
+    <section
+      class="products"
+      id="products"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+    >
       <div class="section-heading">
         <p>OUR COLLECTION</p>
         <h2>Find you Next Favourite.</h2>
@@ -204,7 +225,12 @@
       </div>
 
       <!-- products -->
-      <div class="product-container" id="productContainer" data-aos="fade-up" data-aos-duration="1000"></div>
+      <div
+        class="product-container"
+        id="productContainer"
+        data-aos="fade-up"
+        data-aos-duration="1000"
+      ></div>
 
       <!-- explore more -->
       <div class="explore-more" data-aos="zoom-in" data-aos-duration="1000">
@@ -225,12 +251,22 @@
         >
       </div>
 
-      <div class="bundle-container" id="bundleContainer" data-aos="fade-up" data-aos-duration="1000"></div>
+      <div
+        class="bundle-container"
+        id="bundleContainer"
+        data-aos="fade-up"
+        data-aos-duration="1000"
+      ></div>
     </section>
     <!-- ========== End bundles Section ========== -->
 
     <!-- ========== Start contact Section ========== -->
-    <section class="contact " data-aos="fade-up" data-aos-duration="1000" id="contact">
+    <section
+      class="contact"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+      id="contact"
+    >
       <div class="contact-heading">
         <p>A Little Note to Us</p>
         <h2>Every Good Conversation starts with a little note.</h2>
@@ -241,25 +277,30 @@
       </div>
 
       <div class="contact-name" data-aos="fade-up" data-aos-duration="1000">
-        
-         <dotlottie-wc
-  src="./animation/email.lottie"
-  autoplay
-  loop
-  class="email-animation"
-></dotlottie-wc>
+        <dotlottie-wc
+          src="./animation/email.lottie"
+          autoplay
+          loop
+          class="email-animation"
+        ></dotlottie-wc>
 
-        <div class="contact-image" >
+        <div class="contact-image">
           <img
             src="./images/contact.png"
             alt="image of the old letter with fountain pen"
             loading="lazy"
             decoding="async"
-            data-aos="zoom-in" data-aos-duration="2000"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
           />
           <p>We&apos;d Love to hear your thoughts.</p>
         </div>
-        <form class="contact-form" id="contactForm" data-aos="fade-up" data-aos-duration="1000">
+        <form
+          class="contact-form"
+          id="contactForm"
+          data-aos="fade-up"
+          data-aos-duration="1000"
+        >
           <div class="contact-form-main">
             <h2>Write to Us</h2>
 
@@ -335,19 +376,18 @@
 
         <div class="footer-map">
           <h3>Find Us</h3>
-          <p> RGUKT Nuzvid, Myalvarm Road, Nuzvid, Andra Pradesh - 521202</p>
+          <p>RGUKT Nuzvid, Myalvarm Road, Nuzvid, Andra Pradesh - 521202</p>
 
-          <iframe 
-          src="https://www.google.com/maps?q=IIIT+Nuzvid&output=embed"
-          width="100%"
-          height="180"
-          style="border: 0;"
-          allowfullscreen
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          title="Map showing IIIT Nuzvid"
+          <iframe
+            src="https://www.google.com/maps?q=IIIT+Nuzvid&output=embed"
+            width="100%"
+            height="180"
+            style="border: 0"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Map showing IIIT Nuzvid"
           ></iframe>
-          
         </div>
 
         <div>
@@ -362,47 +402,47 @@
     <!-- ========== End footer Section ========== -->
 
     <!-- audio -->
-     <div class="music-player">
+    <div class="music-player">
       <button type="button" id="musicToggle" title="play KagazKin music">
         <i class="fa-regular fa-music"></i>
       </button>
 
-      <audio id="brandMusic" loop 
-      >
-      <!-- preload="auto" -->
-        <source src="./audio/alex-morgan-light-airy-soft-daylight-578475.mp3" type="audio/mpeg"/>
+      <audio id="brandMusic" loop>
+        <!-- preload="auto" -->
+        <source
+          src="./audio/alex-morgan-light-airy-soft-daylight-578475.mp3"
+          type="audio/mpeg"
+        />
       </audio>
-     </div>
+    </div>
 
-     <!-- customed popup -->
-<div class="welcome-overlay" id="welcomeOverlay">
-  <div class="welcome-popup">
-    <button class="welcome-close" id="welcomeClose">&times;</button>
+    <!-- customed popup -->
+    <div class="welcome-overlay" id="welcomeOverlay">
+      <div class="welcome-popup">
+        <button class="welcome-close" id="welcomeClose">&times;</button>
 
-    <p class="welcome-small">A LITTLE NOTE FROM KAGAZKIN</p>
-    <h2>Every thought deserves a place.</h2>
-    <p class="welcome-description">
-      Welcome! What should we call you?
-    </p>
+        <p class="welcome-small">A LITTLE NOTE FROM KAGAZKIN</p>
+        <h2>Every thought deserves a place.</h2>
+        <p class="welcome-description">Welcome! What should we call you?</p>
 
-     <form id="welcomeForm">
-      <input
-        type="text"
-        id="visitorName"
-        placeholder="Enter your name"
-        autocomplete="given-name"
-      />
+        <form id="welcomeForm">
+          <input
+            type="text"
+            id="visitorName"
+            placeholder="Enter your name"
+            autocomplete="given-name"
+          />
 
-      <button type="submit">Let's Begin</button>
-    </form>
+          <button type="submit">Let's Begin</button>
+        </form>
 
-    <p class="welcome-footer">Make room for your thoughts..</p>
-  </div>
-</div>
+        <p class="welcome-footer">Make room for your thoughts..</p>
+      </div>
+    </div>
 
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    AOS.init();
-  </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
   </body>
 </html>
