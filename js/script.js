@@ -1,13 +1,6 @@
 //* header started
 const menuToggle = document.getElementById("menuToggle");
-
 const navbar = document.getElementById("navbar");
-
-menuToggle.addEventListener("click", () => {
-  const isOpen = navbar.classList.toggle("active");
-
-  updateMenuButton(isOpen);
-});
 
 // update hamburger icon
 function updateMenuButton(isOpen) {
@@ -23,10 +16,17 @@ function updateMenuButton(isOpen) {
     : '<i class="fa-solid fa-bars"></i>';
 }
 
+updateMenuButton(false);
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navbar.classList.toggle("active");
+
+  updateMenuButton(isOpen);
+});
+
 // close menu
 function closeMenu() {
   navbar.classList.remove("active");
-
   updateMenuButton(false);
 }
 
@@ -66,24 +66,96 @@ themeToggle.addEventListener("click", () => {
 
 //* hero section greeting
 const greeting = document.querySelector(".hero-greeting");
+const welcomeOverlay = document.getElementById("welcomeOverlay");
+const welcomeForm = document.getElementById("welcomeForm");
+const visitorNameInput = document.getElementById("visitorName");
+const welcomeClose = document.getElementById("welcomeClose");
 
-function updateGreeting() {
-  const currentHour = new Date().getHours();
+// previosly saved name
+const savedName = localStorage.getItem("visitorName") || "";
 
-  let message;
+// display
+updateGreeting(savedName);
 
-  if (currentHour < 12) {
-    message = "Good Morning! Begin with a fresh page.";
-  } else if (currentHour < 17) {
-    message = "Good Afternoon! Make time your thoughts.";
-  } else {
-    message = "Good evening! Unwind with your thoughts.";
-  }
+// prefill the input if visitor has visited before
+visitorNameInput.value = savedName;
 
-  greeting.innerText = message;
+// popup after 3sec
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    welcomeOverlay.classList.add("show");
+  }, 1000);
+});
+
+// close popup
+function closeWelcomePopup() {
+  welcomeOverlay.classList.remove("show");
 }
 
-updateGreeting();
+welcomeClose.addEventListener("click", closeWelcomePopup);
+
+// close when clicking outside the popup
+welcomeOverlay.addEventListener("click", (event) => {
+  if (event.target === welcomeOverlay) {
+    closeWelcomePopup();
+  }
+});
+
+// save name and personalise greeting
+welcomeForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const visitorName = visitorNameInput.value.trim();
+
+  if (!visitorName) {
+    visitorNameInput.focus();
+    return;
+  }
+
+  localStorage.setItem("visitorName", visitorName);
+
+  console.log("clicked");
+
+  updateGreeting(visitorName);
+
+  closeWelcomePopup();
+});
+
+function updateGreeting(visitorName = "") {
+  const currentHour = new Date().getHours();
+
+  if (visitorName) {
+    if (currentHour < 12) {
+      greeting.textContent = `Good Morning! ${visitorName}, begin with a fresh page.`;
+    } else if (currentHour < 17) {
+      greeting.textContent = `Good Afternoon! ${visitorName}, Make time your thoughts.`;
+    } else {
+      greeting.textContent = `Good evening! ${visitorName}, Unwind with your thoughts.`;
+    }
+  } else {
+    if (currentHour < 12) {
+      greeting.textContent = `Good Morning! begin with a fresh page.`;
+    } else if (currentHour < 17) {
+      greeting.textContent = `Good Afternoon! Make time your thoughts.`;
+    } else {
+      greeting.textContent = `Good evening! Unwind with your thoughts.`;
+    }
+  }
+}
+
+// function personalizeGreeting() {
+//   const visitorName = prompt("Welcome to KagazKin! What is your name?");
+
+//   if (visitorName === null || visitorName.trim() === "") {
+//     updateGreeting();
+//     return;
+//   }
+
+//   updateGreeting(visitorName.trim());
+// }
+
+// // Display the prompt when the page loads
+// personalizeGreeting();
 
 //* our collection(products)
 
@@ -118,6 +190,8 @@ function displayProducts(productList) {
 
     productCard.classList.add("product-card");
 
+    productCard.setAttribute("data-aos", "fade-up");
+
     productCard.innerHTML = `
       <div class="product-image">
         <img src="${product.image}" alt="${product.alt}" loading="lazy" decoding="async">
@@ -147,6 +221,8 @@ function displayProducts(productList) {
     `;
 
     productContainer.appendChild(productCard);
+
+    AOS.refresh();
   });
 }
 
@@ -210,6 +286,8 @@ function displayBundles(bundleList) {
 
     bundleCard.classList.add("bundle-card");
 
+    bundleCard.setAttribute("data-aos", "fade-up");
+
     bundleCard.innerHTML = `
     <div class="bundle-image">
     <img src="${bundle.image}" alt="${bundle.alt}" loading="lazy" decoding="async"/>
@@ -239,6 +317,8 @@ function displayBundles(bundleList) {
     `;
 
     bundleContainer.appendChild(bundleCard);
+
+    AOS.refresh();
   });
 }
 
@@ -275,6 +355,15 @@ productContainer.addEventListener("click", (event) => {
 // audio
 const musicToggle = document.getElementById("musicToggle");
 const brandMusic = document.getElementById("brandMusic");
+
+window.addEventListener("load", async () => {
+  try {
+    await brandMusic.play();
+    musicToggle.innerHTML = '<i class="fa-solid fa-pause"></i>';
+  } catch (error) {
+    console.log("Autoplay blocked by browser.");
+  }
+});
 
 musicToggle.addEventListener("click", async () => {
   if (brandMusic.paused) {

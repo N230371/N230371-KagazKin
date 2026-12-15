@@ -83,24 +83,24 @@
     </video>
 
     <!-- ========== Start hero Section ========== -->
-    <section class="hero" id="home">
+    <section class="hero" id="home" data-aos="fade-up">
       <div class="hero-main">
         <div class="hero-content" data-aos="fade-up" data-aos-duration="1500"
      >
-          <p class="hero-greeting">Good Morning! Begin with a fresh Page.</p>
+          <p class="hero-greeting" data-aos="fade-up">Good Morning! Begin with a fresh Page.</p>
 
-          <h1>
+          <h1 data-aos="fade-up">
             Your thoughts<br />
             deserve a <span>beautiful</span><br />
             place.
           </h1>
 
-          <p class="hero-description">
+          <p class="hero-description" data-aos="fade-up">
             Discover thoughtfully designed journels, planners & statinery that
             make everyday creativity special.
           </p>
 
-          <div class="hero-buttons">
+          <div class="hero-buttons" data-aos="fade-up">
             <a href="#products" class="btn-primary">Shop Now</a>
             <a href="#about" class="btn-secondary">Our Story</a>
           </div>
@@ -114,7 +114,7 @@
             fetchpriority="high"
             decoding="async"
           />
-          <span class="image-label">A LITTLE SPACE FOR YOURSELF</span>
+          <span class="image-label" data-aos="zoom-in">A LITTLE SPACE FOR YOURSELF</span>
         </div>
       </div>
 
@@ -133,7 +133,7 @@
     <!-- ========== End hero Section ========== -->
 
     <!-- ========== Start Our Story Section ========== -->
-    <section class="about" id="about"data-aos="fade-up" data-aos-duration="1000">
+    <section class="about" id="about" data-aos="fade-up" data-aos-duration="1000">
       <div class="about-main">
         <div class="about-image">
           <img
@@ -161,7 +161,7 @@
             deserve a place of their own.
           </p>
           <div class="about-description">
-            <div class="about-why">
+            <div class="about-why" data-aos="fade-up">
               <h3>Why choose us ?</h3>
               <ul>
                 <li>Thoughtfully designed products.</li>
@@ -170,7 +170,7 @@
                 <li>Stationery for every creativity.</li>
               </ul>
             </div>
-            <div class="about-how">
+            <div class="about-how" data-aos="fade-up">
               <h3>How it works ?</h3>
               <ol>
                 <li>Explore the collection.</li>
@@ -263,7 +263,7 @@
           <div class="contact-form-main">
             <h2>Write to Us</h2>
 
-            <div class="form-input">
+            <div class="form-input" data-aos="fade-up">
               <label for="name">Your Name</label>
               <input
                 type="text"
@@ -303,11 +303,11 @@
               ></textarea>
             </div>
 
-            <button type="button" class="contact-btn">Send you Note</button>
+            <button type="submit" class="contact-btn">Send you Note</button>
           </div>
           <p>Made with a little thought and care.</p>
           <p id="formMessage"></p>
-        </vid>
+        </form>
       </div>
     </section>
     <!-- ========== End contact Section ========== -->
@@ -315,7 +315,6 @@
     <!-- ========== Start footer Section ========== -->
     <footer class="footer" id="footer">
       <div class="footer-sub">
-        <!-- <img src="./images/K.png" alt="logo" /> -->
         <div>
           <h2>KagazKin</h2>
           <p>Make Room for your thoughts.</p>
@@ -368,12 +367,40 @@
         <i class="fa-regular fa-music"></i>
       </button>
 
-      <audio id="brandMusic" loop preload="none">
+      <audio id="brandMusic" loop 
+      >
+      <!-- preload="auto" -->
         <source src="./audio/alex-morgan-light-airy-soft-daylight-578475.mp3" type="audio/mpeg"/>
       </audio>
      </div>
 
-     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+     <!-- customed popup -->
+<div class="welcome-overlay" id="welcomeOverlay">
+  <div class="welcome-popup">
+    <button class="welcome-close" id="welcomeClose">&times;</button>
+
+    <p class="welcome-small">A LITTLE NOTE FROM KAGAZKIN</p>
+    <h2>Every thought deserves a place.</h2>
+    <p class="welcome-description">
+      Welcome! What should we call you?
+    </p>
+
+     <form id="welcomeForm">
+      <input
+        type="text"
+        id="visitorName"
+        placeholder="Enter your name"
+        autocomplete="given-name"
+      />
+
+      <button type="submit">Let's Begin</button>
+    </form>
+
+    <p class="welcome-footer">Make room for your thoughts..</p>
+  </div>
+</div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script>
     AOS.init();
   </script>
