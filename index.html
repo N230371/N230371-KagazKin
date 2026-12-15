@@ -8,19 +8,25 @@
 
     <link rel="icon" type="image/png" href="./images/favicon.png" />
     <link rel="stylesheet" href="./css/style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
 
     <script
       src="https://kit.fontawesome.com/d7e76cad7f.js"
       crossorigin="anonymous"
     ></script>
+    <script
+  src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.4/dist/dotlottie-wc.js"
+  type="module">
+</script>
 
     <script src="./js/script.js" defer></script>
   </head>
   <body>
     <!-- ========== Start header Section ========== -->
-    <header class="header">
+    <header class="header" >
       <!-- logo -->
-      <a href="#home" class="logo">
+      <a href="#home" class="logo" data-aos="zoom-in" data-aos-duration="1000">
         <img src="./images/favicon.png" alt="KagazKin logo" />
         <div class="logo-text">
           <h2>KAGAZKIN</h2>
@@ -30,7 +36,7 @@
 
       <!-- navigation -->
       <nav class="navbar" id="navbar">
-        <ul>
+        <ul data-aos="zoom-in" data-aos-duration="1000">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">Our Story</a></li>
           <li><a href="#products">Collection</a></li>
@@ -40,7 +46,7 @@
       </nav>
 
       <!-- header actions -->
-      <div class="header-actions">
+      <div class="header-actions" data-aos="zoom-in" data-aos-duration="1000">
         <!-- Cart -->
         <a href="#products" class="cart" aria-label="Shopping cart">
           <i class="fa-solid fa-bag-shopping"></i>
@@ -63,6 +69,7 @@
           aria-label="Open navigation menu"
           aria-expanded="false"
           aria-controls="navbar"
+          data-aos="fade-up
         >
           <i class="fa-solid fa-bars"></i>
         </button>
@@ -73,7 +80,8 @@
     <!-- ========== Start hero Section ========== -->
     <section class="hero" id="home">
       <div class="hero-main">
-        <div class="hero-content fadeUp">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000"
+     >
           <p class="hero-greeting">Good Morning! Begin with a fresh Page.</p>
 
           <h1>
@@ -93,7 +101,8 @@
           </div>
         </div>
 
-        <div class="hero-image">
+        <div class="hero-image" data-aos="fade-up"
+     data-aos-duration="1000">
           <img
             src="./images/HeroImg2.png"
             alt="Beautiful KagazKin stationery arranged on a desk"
@@ -104,7 +113,7 @@
         </div>
       </div>
 
-      <div class="hero-highlights">
+      <div class="hero-highlights" data-aos="fade-up" data-aos-duration="1000">
         <div class="highlight">
           <p>Premium Quality</p>
         </div>
@@ -119,7 +128,7 @@
     <!-- ========== End hero Section ========== -->
 
     <!-- ========== Start Our Story Section ========== -->
-    <section class="about fadeUp" id="about">
+    <section class="about" id="about"data-aos="fade-up" data-aos-duration="1000">
       <div class="about-main">
         <div class="about-image">
           <img
@@ -127,6 +136,7 @@
             alt="KagazKin stationery on a desk."
             loading="lazy"
             decoding="async"
+            data-aos="zoom-in" data-aos-duration="1000"
           />
 
           <span class="about-img-label">
@@ -134,7 +144,7 @@
           >
         </div>
 
-        <div class="about-content">
+        <div class="about-content" data-aos="fade-up" data-aos-duration="1000">
           <p class="about-tag">Our Story</p>
           <h2>
             More than paper <br />
@@ -170,7 +180,7 @@
     <!-- ========== End Our Story Section ========== -->
 
     <!-- ========== Start OUt collection Section ========== -->
-    <section class="products fadeUp" id="products">
+    <section class="products" id="products" data-aos="fade-up" data-aos-duration="1000">
       <div class="section-heading">
         <p>OUR COLLECTION</p>
         <h2>Find you Next Favourite.</h2>
@@ -178,7 +188,7 @@
       </div>
 
       <!-- filter button -->
-      <div class="products-filters fadeUp">
+      <div class="products-filters" data-aos="fade-up" data-aos-duration="1000">
         <button class="filter-btn active" data-category="all">All</button>
         <button class="filter-btn" data-category="journels">Journels</button>
         <button class="filter-btn" data-category="planning">Planning</button>
@@ -189,10 +199,10 @@
       </div>
 
       <!-- products -->
-      <div class="product-container fadeUp" id="productContainer"></div>
+      <div class="product-container" id="productContainer" data-aos="fade-up" data-aos-duration="1000"></div>
 
       <!-- explore more -->
-      <div class="explore-more fadeUp">
+      <div class="explore-more" data-aos="zoom-in" data-aos-duration="1000">
         <hr />
         <p>Explore More</p>
         <hr />
@@ -201,8 +211,8 @@
     <!-- ========== End OUt collection Section ========== -->
 
     <!-- ========== Start bundles Section ========== -->
-    <section class="bundles fadeUp" id="pricing">
-      <div class="section-heading">
+    <section class="bundles" id="pricing">
+      <div class="section-heading" data-aos="fade-up" data-aos-duration="1000">
         <p>CURATED FOR YOU</p>
         <h2>More Joy, Beautifully Bundled.</h2>
         <span>
@@ -210,12 +220,12 @@
         >
       </div>
 
-      <div class="bundle-container fadeUp" id="bundleContainer"></div>
+      <div class="bundle-container" id="bundleContainer" data-aos="fade-up" data-aos-duration="1000"></div>
     </section>
     <!-- ========== End bundles Section ========== -->
 
     <!-- ========== Start contact Section ========== -->
-    <section class="contact fadeUp" id="contact">
+    <section class="contact " data-aos="fade-up" data-aos-duration="1000" id="contact">
       <div class="contact-heading">
         <p>A Little Note to Us</p>
         <h2>Every Good Conversation starts with a little note.</h2>
@@ -225,17 +235,18 @@
         </h3>
       </div>
 
-      <div class="contact-name">
-        <div class="contact-image fadeUp">
+      <div class="contact-name" data-aos="fade-up" data-aos-duration="1000">
+        <div class="contact-image" >
           <img
             src="./images/contact.png"
             alt="image of the old letter with fountain pen"
             loading="lazy"
             decoding="async"
+            data-aos="zoom-in" data-aos-duration="1000"
           />
           <p>We&apos;d Love to hear your thoughts.</p>
         </div>
-        <form class="contact-form fadeUp" id="contactForm">
+        <form class="contact-form" id="contactForm" data-aos="fade-up" data-aos-duration="1000">
           <div class="contact-form-main">
             <h2>Write to Us</h2>
 
@@ -283,7 +294,7 @@
           </div>
           <p>Made with a little thought and care.</p>
           <p id="formMessage"></p>
-        </>
+        </vid>
       </div>
     </section>
     <!-- ========== End contact Section ========== -->
@@ -329,5 +340,10 @@
       </p>
     </footer>
     <!-- ========== End footer Section ========== -->
+
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
   </body>
 </html>

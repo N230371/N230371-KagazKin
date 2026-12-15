@@ -1091,7 +1091,7 @@ body.dark .contact-form .contact-form-main input,
 
   width: 100%;
 
-  transition: all 0.3s ease;
+  /* transition: all 0.3s ease; */
   background: var(--color1);
   color: var(--color3);
 
