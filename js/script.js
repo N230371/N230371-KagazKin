@@ -96,6 +96,10 @@ async function loadProducts() {
   try {
     const response = await fetch("/N230371-KagazKin/data/products.json");
 
+    if (!response.ok) {
+      throw new Error(`HTTP error: ${response.status}`);
+    }
+
     products = await response.json();
 
     displayProducts(products);
@@ -110,13 +114,13 @@ function displayProducts(productList) {
   productContainer.innerHTML = "";
 
   productList.forEach((product) => {
-    const productCard = document.createElement("div");
+    const productCard = document.createElement("article");
 
     productCard.classList.add("product-card");
 
     productCard.innerHTML = `
       <div class="product-image">
-        <img src="${product.image}" alt="${product.alt}">
+        <img src="${product.image}" alt="${product.alt}" loading="lazy" decoding="async">
       </div>
 
       <div class="product-info">
@@ -185,6 +189,10 @@ async function loadBundles() {
   try {
     const response = await fetch("/N230371-KagazKin/data/bundles.json");
 
+    if (!response.ok) {
+      throw new Error(`HTTP error: ${response.status}`);
+    }
+
     const bundles = await response.json();
 
     displayBundles(bundles);
@@ -204,7 +212,7 @@ function displayBundles(bundleList) {
 
     bundleCard.innerHTML = `
     <div class="bundle-image">
-    <img src="${bundle.image}" alt="${bundle.alt}"/>
+    <img src="${bundle.image}" alt="${bundle.alt}" loading="lazy" decoding="async"/>
     <span class="bundle-label">${bundle.label}</span>
     </div>
 
@@ -235,3 +243,18 @@ function displayBundles(bundleList) {
 }
 
 loadBundles();
+
+// contact form
+const contactForm = document.getElementById("contactForm");
+const formMessage = document.getElementById("formMessage");
+
+contactForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  formMessage.textContent = "Thank you for your note!!";
+
+  contactForm.reset();
+});
+
+// footer
+document.getElementById("currentYear").textContent = new Date().getFullYear();
