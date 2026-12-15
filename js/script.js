@@ -271,3 +271,21 @@ productContainer.addEventListener("click", (event) => {
     cartCountEl.textContent = count;
   }
 });
+
+// audio
+const musicToggle = document.getElementById("musicToggle");
+const brandMusic = document.getElementById("brandMusic");
+
+musicToggle.addEventListener("click", async () => {
+  if (brandMusic.paused) {
+    try {
+      await brandMusic.play();
+      musicToggle.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    } catch (error) {
+      console.log("unable to play: ", error);
+    }
+  } else {
+    brandMusic.pause();
+    musicToggle.innerHTML = '<i class="fa-solid fa-music"></i>';
+  }
+});
